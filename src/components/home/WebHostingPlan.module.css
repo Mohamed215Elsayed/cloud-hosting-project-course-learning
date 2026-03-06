@@ -1,0 +1,96 @@
+
+.planCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 75%;
+    border-radius: 0.5rem; 
+    padding: 1rem; 
+    background-color: #e5e7eb;
+    margin-bottom: 1.75rem;
+  }
+  
+  @media (min-width: 768px) {
+    .planCard {
+      width: 50%; 
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .planCard {
+      width: 25%; 
+    }
+  }
+  
+  .planTitle {
+    font-size: 1.875rem; 
+    font-weight: 700; 
+    color: #581c87; 
+  }
+  
+  .planPrice {
+    font-size: 1.875rem; 
+    font-weight: 700; 
+    color: #111827; 
+    margin: 1.25rem 0;
+  }
+  
+  .discountBadge {
+    background-color: #fee2e2; 
+    color: #7f1d1d;
+    border-radius: 9999px; 
+    padding: 0.25rem 0.5rem; 
+    font-weight: 600; 
+  }
+  
+  .featuresSection {
+    margin-top: 1.5rem; 
+  }
+  
+  .featuresTitle {
+    font-size: 1.5rem;
+    margin-bottom: 0.25rem; 
+    font-weight: 600; 
+    color: #7e22ce;
+  }
+  
+  .featureItem {
+    display: flex;
+    align-items: center;
+    color: #15803d;
+    margin-bottom: 0.25rem; 
+    padding-left: 0.75rem; 
+    transition: transform 0.2s;
+  }
+  .featureItem:hover {
+    transform: translateX(5px);
+  }
+  .featureIcon {
+    margin-right: 0.5rem;
+    flex-shrink: 0;
+    font-size: 1.25rem;
+  }
+
+  .buyButton {
+    border: 2px solid #111827; 
+    background: transparent;
+    margin-top: 1rem; 
+    color: #111827; 
+    width: 100%;
+    border-radius: 9999px; 
+    font-size: 1.5rem;
+    font-weight: 700; 
+    padding: 0.25rem; 
+    transition: all 0.2s; 
+    cursor: pointer;  
+    letter-spacing: 0.05em;
+  }
+  
+  .buyButton:hover {
+    color: white;
+    background-color: #111827;
+  }
+  .buyButton:active {
+    transform: scale(0.95);
+  }
